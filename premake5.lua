@@ -2,7 +2,7 @@ project "Box2D"
     kind "StaticLib"
     language "C++"
     cppdialect "C++11"
-    staticruntime "off"             -- still don't know what it means :-)
+    staticruntime "on"             -- still don't know what it means :-)
 
     targetdir ("bin/" .. outputdir .. "/%{prj.name}")
     objdir ("bin-intermediates/" .. outputdir .. "/%{prj.name}")
